@@ -1,12 +1,14 @@
 # Tech-Documentation
 
 TECHNOLOGY DOMAINS AND THEIR ASSOCIATED INDUSTRIES
+
 INTRODUCTION:
 Technology has become an integral part of modern society and plays a significant role in the growth and development of various industries. Different technology domains contribute to solving real-world problems, improving efficiency, enhancing security, and providing innovative solutions for businesses and individuals.
 
 This document explores four important technology domains: Software Technologies, Cyber Security, Network and Data Security, and Web Technologies. It also discusses the industries associated with these domains and highlights their importance in today's digital world. Understanding these domains helps us recognize how technology influences our daily lives and supports the advancement of different sectors.
 
 1. SOFTWARE TECHNOLOGIES
+
 INTRODUCTION:
 Software technology is one of the most important domains in the modern digital world. It focuses on the development, testing, deployment, and maintenance of software applications that help users perform various tasks efficiently. From mobile applications and websites to business management systems, software technology plays a major role in our daily lives.
 
@@ -38,7 +40,8 @@ CONCLUSION:
 Software technology has transformed the way people work, communicate, learn, and conduct business. Its applications can be seen in various industries such as healthcare, banking, education, e-commerce, and entertainment. As technology advances, software technologies will continue to play a crucial role in shaping the future.
 
 2. CYBER SECURITY
-Introduction:
+   
+INTRODUCTION:
 Cyber Security is the practice of protecting computer systems, networks, and digital information from cyber threats and unauthorized access. As the world becomes more dependent on technology and the internet, the importance of cyber security continues to increase. It helps individuals and organizations protect sensitive information, maintain privacy, and ensure the safe operation of digital systems.
 
 Cyber attacks such as phishing, malware, ransomware, and data breaches can cause significant financial and reputational damage. Cyber security aims to prevent these threats and create a secure digital environment.
@@ -69,6 +72,7 @@ CONCLUSION:
 Cyber security has become an essential requirement for organizations across various industries. From banking and healthcare to government and e-commerce, every sector depends on cyber security to protect valuable information and maintain trust. As technology continues to evolve, the demand for effective cyber security solutions and skilled professionals will continue to grow.
 
 3. NETWORK AND DATA SECURITY
+
 INTRODUCTION:
 Network and Data Security focuses on protecting computer networks and sensitive information from unauthorized access, misuse, modification, or destruction. It involves implementing security measures that ensure data remains confidential, accurate, and available only to authorized users.
 
@@ -100,6 +104,7 @@ CONCLUSION:
 Network and Data Security plays a crucial role in protecting digital information and communication systems. Various industries such as banking, healthcare, telecommunications, and cloud computing rely on these security measures to safeguard sensitive data. As technology continues to advance, the importance of network and data security will continue to grow.
 
 4. WEB TECHNOLOGIES
+   
 INTRODUCTION:
 Web Technologies refer to the tools, programming languages, frameworks, and protocols used to create and maintain websites and web applications. They enable users to access information, communicate, perform transactions, and use online services through web browsers.
 
